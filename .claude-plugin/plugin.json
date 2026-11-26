@@ -1,0 +1,18 @@
+{
+  "name": "menopause-nutrition-starter",
+  "displayName": "Menopause Nutrition Guide: Free Starter",
+  "version": "1.0.0",
+  "description": "An interactive introduction to eating well in perimenopause, menopause and postmenopause: what changes in the body, what food can and cannot do, why food advice is so confusing, how to judge the evidence behind a food or diet claim, and when to see a doctor or registered dietitian. Evidence-based and informed by the personal experience of its creators, who are not doctors or dietitians. Educational information only, not medical or dietetic advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/menopause-nutrition-starter",
+  "supportUrl": "https://github.com/Kev-Dani/menopause-nutrition-starter/issues",
+  "keywords": [
+    "menopause",
+    "perimenopause",
+    "nutrition",
+    "healthy eating",
+    "women's health"
+  ]
+}
