@@ -34,9 +34,9 @@ If the guide does not respond as described, start a new chat and check that the 
 
 This is an AI-powered, self-guided skill. You are not communicating with Dani or Kevin, and it does not include direct access to them. It provides educational information only. It is not medical or dietetic advice, diagnosis or treatment. See a doctor or registered dietitian about any medical condition, and before making significant changes to how you eat. No results are guaranteed.
 
-## The complete version
+## About the paid version
 
-The complete Menopause Nutrition Guide is available at https://payhip.com/b/nj5GX
+Kev-Dani also sells a complete version of this guide (the Menopause Nutrition Guide) separately, through Payhip. This free Starter does not advertise it. Only if a user asks whether there is more, the skill may mention once that the complete version is available from Kev-Dani on Payhip; the skill itself gives no link. You can find the complete version here: https://payhip.com/b/nj5GX There are no ads or affiliate links. The free Starter is complete and useful on its own.
 
 ## Licence
 
